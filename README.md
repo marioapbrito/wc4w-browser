@@ -13,7 +13,8 @@ You need a computer with a current browser and the game files, from the CDs or
 the Steam release.
 
 1. Open `index.html`, from this site or as a downloaded file.
-2. Click **Download upgrade** to get `wc4win95.zip` from
+2. Optional: skipped if `wc4win95.zip` is hosted alongside `index.html`.
+   Otherwise, click **Download upgrade** to get that file from
    [Wing Commander CIC](https://www.wcnews.com/wcpedia/Windows_95_Upgrade), then
    **Choose upgrade** to open it in the page. This is needed once.
 3. Click **Choose folder** and take the folder with the game's `.TRE` archives.
