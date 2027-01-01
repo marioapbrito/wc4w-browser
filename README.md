@@ -32,9 +32,13 @@ the Steam release.
 
 ## Campaigns
 
-**Campaign** has Wing Commander IV and a short new one, Pirate Patrol. It uses
-ships and rooms from your copy of the game and doesn't change your files. Each
-campaign has its own saved games. Export and import work on the chosen one.
+**Campaign** has Wing Commander IV and a short new one, Pirate Patrol. Pirate
+Patrol is a proof of concept with a single mission: it lays the foundations for
+custom campaigns in the future.
+
+It uses ships and rooms from your copy of the game and doesn't change your
+files. Each campaign has its own saved games. Export and import work on the
+chosen one.
 
 ## Good to know
 
