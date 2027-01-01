@@ -29,6 +29,12 @@ the Steam release.
 - Enhanced movies in `.vob` or `.mp4` files are found in the game folder, or in
   another one that you choose. The page remembers your choice.
 
+## Campaigns
+
+**Campaign** has Wing Commander IV and a short new one, Pirate Patrol. It uses
+ships and rooms from your copy of the game and doesn't change your files. Each
+campaign has its own saved games. Export and import work on the chosen one.
+
 ## Good to know
 
 - Saved games stay in the browser, for the address that you opened the page
